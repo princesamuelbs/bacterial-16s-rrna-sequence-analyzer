@@ -1,0 +1,4 @@
+Organism,Sequence Length,Adenine,Thymine,Guanine,Cytosine,Ambiguous N,GC Content (%)
+"J01859.1 Escherichia coli 16S ribosomal RNA, complete sequence",1541,389,313,487,352,0,54.45
+"NR_074902.1 Escherichia fergusonii ATCC 35469 16S ribosomal RNA, complete sequence",1542,387,315,488,352,0,54.47
+"NR_114042.1 Escherichia coli strain NBRC 102203 16S ribosomal RNA, partial sequence",1467,368,292,467,337,3,54.92
