@@ -54,7 +54,13 @@ The Python program generates two graphical outputs:
 2. **GC Content Comparison:** Compares the percentage of guanine (G) and cytosine (C) in each sequence.
 
 The analysis results are also exported as a CSV file for further examination.
+### Nucleotide Composition
 
+![Nucleotide Composition](results/nucleotide_composition.png)
+
+### GC Content Comparison
+
+![GC Content Comparison](results/gc_content_comparison.png)
 ## Key Findings
 
 - Guanine (G) is the most abundant nucleotide in the three analyzed sequences.
