@@ -155,3 +155,19 @@ Make sure the FASTA files are available in the `data` folder.
 ## Author
 
 Developed as a beginner bioinformatics project to explore bacterial 16S rRNA sequences using Python.
+## Running the Analysis Scripts
+
+Run these commands from the project folder in the VS Code terminal:
+
+```bash
+# 1. Analyze a single FASTA sequence
+python sequence_analyzer.py
+
+# 2. Analyze multiple FASTA sequences
+python multi_fasta_reader.py
+
+# 3. Generate visualizations
+python visualize_sequences.py
+
+# 4. Export results to CSV
+python export_results.py
